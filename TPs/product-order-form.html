@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product order form</title>
+</head>
+<body>
+
+    <header>
+        <h1>TechShop</h1>
+    </header>
+
+    <main>
+        <!-- product info section -->
+        <section>
+            <!-- product title -->
+            <h2>Wireless Bluetooth Headphones</h2>
+
+            <!-- image block -->
+            <div>
+                <img src="product.png" alt="" width="300">
+            </div>
+            <!-- Product Description block -->
+            <div>
+                <h3>Product Description</h3>
+                <p>
+                    Experience premium sound quality with our latest 
+                    wireless Bluetooth headphones. Featuring noise 
+                    cancellation technology, a comfortable over-ear 
+                    design, and up to 30 hours of battery life.
+                </p>
+                <!-- Key Features block-->
+                <h3>Key Features:</h3>
+                <ul>
+                    <li>Active Noise Cancellation</li>
+                    <li>30-hour battery life</li>
+                    <li>Bluetooth 5.0 technology</li>
+                    <li>Built-in microphone for calls</li>
+                    <li>Built-in microphone for calls</li>
+                </ul>
+                <p><strong>Price: $129.99</strong></p>
+
+            </div>
+
+
+
+        </section>
+
+        <!-- order form section -->
+        <section>
+            <h2>Order Form</h2>
+
+            <form>
+                <fieldset>
+                    <legend>Product Selection</legend>
+
+                    <div>
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" id="quantity" min="1" max="50">
+                    </div>
+
+                    <div>
+                        <label for="color">Color:</label>
+                        <select name="color" id="color">
+                            <option value="black">Black</option>
+                            <option value="white">White</option>
+                            <option value="bleu">Blue</option>
+                            <option value="red">Red</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="">Warranty:</label>
+                        <input type="radio" id="none" value="none">
+                        <label for="none">No extended warranty</label>
+
+                        <input type="radio" id="1year" value="1year">
+                        <label for="1year">1 year extended warranty (+$15)</label>
+
+                        <input type="radio" id="2years" value="2years">
+                        <label for="2years">2 year extended warranty (+$25)</label>
+
+                    </div>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <div>
+                        <label for="firstname"> First Name: </label>
+                        <input type="text" id="firstname" placeholder="Your firt name">
+                    </div>
+                    <div>
+                        <label for="lastname"> Last Name: </label>
+                        <input type="text" id="lastname" placeholder="Your last name">
+                    </div>
+                    <div>
+                        <label for="email"> Email: </label>
+                        <input type="email" id="email" placeholder="your.email@gmail.com">
+                    </div>
+                    <div>
+                        <label for="tel"> Phone Number: </label>
+                        <input type="tel" id="tel" placeholder="+1 234 567 8900">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Shipping Address</legend>
+                    <div>
+                        <label for="address"> Street Address: </label>
+                        <input type="text" id="address" placeholder="123 Main street">
+                    </div>
+                    <div>
+                        <label for="city">City:</label>
+                        <input type="text" id="city" placeholder="your city">
+                    </div>
+                    <div>
+                        <label for="address">ZIP Code:  </label>
+                        <input type="text" id="zipcode" placeholder="1234">
+                    </div>
+                    <div>
+                        <label for="country"> Country: </label>
+                        <select name="country" id="country">
+                            <option value="us">United state</option>
+                            <option value="canada">canada</option>
+                            <option value="france">France</option>
+                        </select>
+                    </div>
+                
+                </fieldset>
+
+                <fieldset>
+                    <legend>Payment Method</legend>
+                    <div>
+                        <label for="payment"> Payment Method: </label>
+                        <select name="payment" id="payment">
+                            <option value="credit">Credit card</option>
+                            <option value="paypal">PayPal</option>
+                            <option value="debit">Debit card</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="cardname"> Name on Card: </label>
+                        <input type="text" id="cardname" placeholder=" AS it Appears on your card">
+                    </div>
+                    <div>
+                        <label for="cardnumber"> Card Number:  </label>
+                        <input type="text" id="cardnumber" placeholder="1234 3456 3457 9976">
+                    </div>
+                    <div>
+                        <label for="carddate"> Expiry Date:  </label>
+                        <input type="date" id="carddate" placeholder=" MM/YY">
+                    </div>
+                    <div>
+                        <label for="cvv">  CVV:  </label>
+                        <input type="text" id="cvv" placeholder="123">
+                    </div>
+                </fieldset>
+
+                <div>
+                    <button type="submit">Place Order</button>
+                    <button type="reset">Reset Form</button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2023 TechShop. All rights reserved.</p>
+        <p>Contact us: support@techshop.example.com | +1 800 123 4567</p>
+    </footer>
+    
+</body>
+</html>
